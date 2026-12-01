@@ -55,20 +55,24 @@ h1 img {
   text-shadow: 0 0 1rem rgba(143, 211, 255, 0.5);
 }
 
-.video {
-  width: min(92vw, 900px);
-  aspect-ratio: 16 / 9;
-  margin-top: 1.5rem;
-  border-radius: 6px;
-  overflow: hidden;
-  background: #000;
-  box-shadow: 0 0 2.5rem rgba(143, 211, 255, 0.25);
+.merch {
+  width: min(92vw, 560px);
+  margin: 1.5rem 0 0;
 }
-.video iframe {
+.merch img {
   display: block;
   width: 100%;
-  height: 100%;
-  border: 0;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 0 2.5rem rgba(143, 211, 255, 0.25);
+}
+.merch figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+  text-align: center;
 }
 
 .contact {
@@ -86,13 +90,15 @@ h1 img {
   flex-direction: column;
   gap: 0.4rem;
 }
-.contact span {
+.contact span,
+.merch span {
   font-size: 0.85rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
   color: var(--bolt);
 }
-.contact a {
+.contact a,
+.merch a {
   font-family: system-ui, sans-serif;
   font-size: clamp(1rem, 2.2vw, 1.15rem);
   color: var(--sand);
@@ -102,7 +108,9 @@ h1 img {
   overflow-wrap: anywhere;
 }
 .contact a:hover,
-.contact a:focus-visible {
+.contact a:focus-visible,
+.merch a:hover,
+.merch a:focus-visible {
   color: #fff;
   border-bottom-color: var(--bolt);
   text-shadow: 0 0 0.8rem rgba(143, 211, 255, 0.6);

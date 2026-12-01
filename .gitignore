@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+tags
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local tooling
+node_modules/
+.env
+.env.*
+*.log
